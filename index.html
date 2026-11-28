@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre Nós | Rafting Aventura</title>
-  <meta name="description" content="Conheça a história da Rafting Aventura, nossa equipe especializada e as melhores expedições em corredeiras do Brasil.">
+  <title>Fale Conosco | Rafting Aventura</title>
+  <meta name="description" content="Entre em contato com a Rafting Aventura para tirar dúvidas, fazer reservas, enviar sugestões ou conhecer nossa localização e equipe.">
   <meta name="author" content="Saymon Keavin De Sousa Pereira">
   <link rel="stylesheet" href="estilos/rafting.css">
 </head>
@@ -20,48 +20,97 @@
   </header>
 
   <main>
-    <div class="hero">
-      <img src="imagens/hero.jpg" alt="Equipe descendo corredeiras">
-      <h1>Rafting Aventura</h1>
-      <article>
-        <img src="imagens/cliente-feliz.jpg" alt="Cliente sorrindo no bote">
-        <p>Nossa missão é proporcionar experiências inesquecíveis nas corredeiras mais emocionantes, unindo segurança máxima, respeito à natureza e pura adrenalina.</p>
-      </article>
-    </div>
+    <h1>Fale Conosco</h1>
 
-    <section class="historia">
-      <h2>História</h2>
-      <div class="historia-conteudo">
-        <p>Fundada por apaixonados por esportes aquáticos, nossa empresa começou com apenas dois botes e o sonho de explorar os rios mais desafiadores da região.</p>
-        <img src="imagens/historia.jpg" alt="Primeira expedição de rafting">
-        <p>Ao longo dos anos, crescemos e nos tornamos referência em ecoturismo, guiando milhares de aventureiros com instrutores certificados e equipamentos de ponta.</p>
+   
+    <section class="info-contato">
+      <div class="dados-empresa">
+        <h2>Informações da Empresa</h2>
+        <p><strong>Endereço:</strong> Estrada das Corredeiras, km 14 - Serra do Mar, PR</p>
+        <p><strong>Telefone:</strong> (41) 99999-8888 / (41) 3333-4444</p>
+        <p><strong>E-mail:</strong> contato@raftingaventura.com.br</p>
+      </div>
+
+      <div class="mapa-container">
+        
+        <iframe 
+          src="https://google.com" 
+          width="400" 
+          height="300" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização da Rafting Aventura no Google Maps">
+        </iframe>
       </div>
     </section>
 
-    <section class="aventura">
-      <h2>A aventura está te esperando!</h2>
-      <div class="galeria-aventuras">
+    
+    <section class="equipe">
+      <h2>Nossa Equipe</h2>
+      <div class="galeria-equipe">
         <figure>
-          <img src="imagens/aventura1.jpg" alt="Cachoeira Salto do Tigre em Matinhos">
-          <figcaption>Salto do Tigre</figcaption>
+          <img src="imagens/funcionario1.jpg" alt="Carlos Mendes, Guia Líder de Rafting">
+          <figcaption>Carlos Mendes – Guia Líder de Corredeiras</figcaption>
         </figure>
         <figure>
-          <img src="imagens/aventura2.jpg" alt="Corredeira do Rio Paranapanema">
-          <figcaption>Corredeira do Rio Paranapanema</figcaption>
+          <img src="imagens/funcionario2.jpg" alt="Mariana Costa, Coordenadora de Segurança">
+          <figcaption>Mariana Costa – Coordenadora de Segurança</figcaption>
         </figure>
         <figure>
-          <img src="imagens/aventura3.jpg" alt="Corredeira do Rio Jacaré">
-          <figcaption>Corredeira do Rio Jacaré</figcaption>
-        </figure>
-        <figure>
-          <img src="imagens/aventura4.jpg" alt="Cânion das Águas Bravas">
-          <figcaption>Cânion das Águas Bravas</figcaption>
-        </figure>
-        <figure>
-          <img src="imagens/aventura5.jpg" alt="Descida da Cachoeira Alta">
-          <figcaption>Descida da Cachoeira Alta</figcaption>
+          <img src="imagens/funcionario3.jpg" alt="Rafael Oliveira, Atendimento e Reservas">
+          <figcaption>Rafael Oliveira – Atendimento e Reservas</figcaption>
         </figure>
       </div>
+    </section>
+
+   
+    <section class="formulario-contato">
+      <h2>Envie sua Mensagem</h2>
+      <form action="#" method="post">
+        <div class="campo">
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <fieldset class="campo-radio">
+          <legend>Finalidade da Mensagem:</legend>
+          
+          <label for="consulta">
+            <input type="radio" id="consulta" name="finalidade" value="consulta" required>
+            Consulta Geral
+          </label>
+
+          <label for="reserva">
+            <input type="radio" id="reserva" name="finalidade" value="reserva">
+            Pergunta sobre Reserva
+          </label>
+
+          <label for="sugestao">
+            <input type="radio" id="sugestao" name="finalidade" value="sugestao">
+            Sugestão de Site
+          </label>
+        </fieldset>
+
+        <div class="campo">
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        </div>
+
+        <div class="campo-checkbox">
+          <label for="newsletter">
+            <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+            Quero receber a newsletter mensal
+          </label>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar Mensagem de Contato</button>
+      </form>
     </section>
   </main>
 
